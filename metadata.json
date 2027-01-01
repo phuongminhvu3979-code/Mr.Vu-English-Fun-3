@@ -1,0 +1,6 @@
+{
+  "name": "Global Success 9 — Tiếng Anh Tương Tác THCS",
+  "description": "Ứng dụng học tiếng Anh tương tác lớp 9 theo chương trình Global Success (CT GDPT 2018) với đầy đủ 12 Unit, 8 kỹ năng, chấm điểm và giải thích bằng AI tiếng Việt.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

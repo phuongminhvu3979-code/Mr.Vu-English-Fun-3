@@ -6,7 +6,7 @@ import type {
 } from '../types/curriculum';
 
 export const STATS_WEB_APP_URL =
-  'https://script.google.com/macros/s/AKfycbwjsXO5ODHWNUDUSNMAwOdqeTRAXMxVgX18LcmzOC_BywfpkGoBXNToDXMkW8WkbVtHMQ/exec';
+  'https://script.google.com/macros/s/AKfycbwMRw9dv0mLnUGP2ZmEih41pFfvlRNUvii06GGRWQE4cqtF-LulxkwR-3rLv_meERAWZQ/exec';
 
 export interface StatsPayload {
   studentName: string;

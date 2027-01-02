@@ -3,8 +3,8 @@ import { UNITS_1_TO_4 } from './units1to4';
 import { UNITS_5_TO_8 } from './units5to8';
 import { UNITS_9_TO_12 } from './units9to12';
 
-export const APP_BRAND_IMAGE = '/assets/aistudio/Mr_Vu_English_Fun_5640c041.jpg';
-export const HERO_CLASSROOM_IMAGE = '/assets/aistudio/Mr_Vu_English_Fun_5640c041.jpg';
+export const APP_BRAND_IMAGE = '/assets/aistudio/Mr_Vu_English_Fun_banner.jpg';
+export const HERO_CLASSROOM_IMAGE = '/assets/aistudio/Mr_Vu_English_Fun_banner.jpg';
 
 export const CLASS_OPTIONS: ClassName[] = ['9.1', '9.2', '9.3', '9.4', '9.5', '9.6', '9.7'];
 

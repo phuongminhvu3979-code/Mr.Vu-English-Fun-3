@@ -82,12 +82,12 @@ export function createApiApp() {
   // Direct attachment download for the brand image (static path only)
   app.get("/api/download-brand-image", (_req, res) => {
     const candidates = [
-      path.resolve(projectRoot, "dist/assets/aistudio/Mr_Vu_English_Fun_5640c041.jpg"),
-      path.resolve(projectRoot, "public/assets/aistudio/Mr_Vu_English_Fun_5640c041.jpg"),
+      path.resolve(projectRoot, "dist/assets/aistudio/Mr_Vu_English_Fun_banner.jpg"),
+      path.resolve(projectRoot, "public/assets/aistudio/Mr_Vu_English_Fun_banner.jpg"),
     ];
     const existing = candidates.find((p) => fs.existsSync(p));
     if (!existing) {
-      res.redirect(302, "/assets/aistudio/Mr_Vu_English_Fun_5640c041.jpg");
+      res.redirect(302, "/assets/aistudio/Mr_Vu_English_Fun_banner.jpg");
       return;
     }
     res.download(existing, "Mr_Vu_English_Fun.jpg", (err) => {
